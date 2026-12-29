@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"donuthelper","version":"1.0","name":"Donut Helper","environment":"client",
+"entrypoints":{"client":["hu.donut.DonutHelper"]},
+"depends":{"minecraft":"1.21.11","fabric-api":"*"}}
